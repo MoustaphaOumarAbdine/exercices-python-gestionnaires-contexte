@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+
+# Fichiers produits par l'exécution des scripts
+temp.txt
+a.txt
+b.txt
+c.txt
+log.txt
+journal.log
